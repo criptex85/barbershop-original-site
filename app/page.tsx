@@ -357,7 +357,9 @@ export default function Home() {
   <a className="barber-book" href="tel:+34674636323">
     <Phone size={15} /> +34 674 636 323
   </a>
-</article>
+            <a className="barber-instagram" href="https://www.instagram.com/original___barber/" target="_blank" rel="noopener noreferrer">
+  Instagram: @original___barber
+</a></article>
 
 <article className="barber-card">
   <div className="barber-photo">
@@ -372,6 +374,9 @@ export default function Home() {
   <a className="barber-book" href="tel:+34711098009">
     <Phone size={15} /> +34 711 098 009
   </a>
+  <a className="barber-instagram" href="https://www.instagram.com/ashthebarber_/" target="_blank" rel="noopener noreferrer">
+  Instagram: @ashthebarber_
+</a>
 </article>        </div>
       </section>
 
