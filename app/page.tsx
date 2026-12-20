@@ -345,16 +345,34 @@ export default function Home() {
 
         <div className="team-grid">
           <article className="barber-card">
-            <div className="barber-photo"><img src="/images/tim.jpeg" alt={t.timAlt} /></div>
-            <div className="barber-info"><div><p>{t.seniorBarber}</p><h3>Tim</h3></div></div>
-            <a className="barber-book" href="tel:+34674636323"><Phone size={15} /> +34 674 636 323</a>
-          </article>
-          <article className="barber-card">
-  <div className="barber-photo"><img src="/images/AshBarber.jpeg" alt="Ash" /></div>
-  <div className="barber-info"><div><p>British Barber</p><h3>Ash</h3></div></div>
-  <a className="barber-book" href={BOOKSY_URL} target="_blank" rel="noreferrer">Book Now</a>
+  <div className="barber-photo">
+    <img src="/images/tim.jpeg" alt={t.timAlt} />
+  </div>
+  <div className="barber-info">
+    <div><p>{t.seniorBarber}</p><h3>Tim</h3></div>
+  </div>
+  <p className="barber-description">
+    Fundador y director de Barbershop Original.
+  </p>
+  <a className="barber-book" href="tel:+34674636323">
+    <Phone size={15} /> +34 674 636 323
+  </a>
 </article>
-        </div>
+
+<article className="barber-card">
+  <div className="barber-photo">
+    <img src="/images/AshBarber.jpeg" alt="Ash" />
+  </div>
+  <div className="barber-info">
+    <div><p>{t.seniorBarber}</p><h3>Ash</h3></div>
+  </div>
+  <p className="barber-description">
+    Más de 10 años de experiencia. Director de una barbería en Inglaterra.
+  </p>
+  <a className="barber-book" href="tel:+34711098009">
+    <Phone size={15} /> +34 711 098 009
+  </a>
+</article>        </div>
       </section>
 
       <section className="booking" id="booking">
