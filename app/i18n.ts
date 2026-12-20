@@ -59,6 +59,8 @@ type Copy = {
   teamHeadingTwo: string;
   reviews: string;
   seniorBarber: string;
+  timDescription: string;
+ashDescription: string;
   timAlt: string;
   bookingKicker: string;
   bookingLineOne: string;
@@ -150,6 +152,8 @@ export const translations: Record<Language, Copy> = {
     teamHeadingTwo: 'мастера',
     reviews: '186 отзывов на Booksy',
     seniorBarber: 'Старший барбер',
+    timDescription: 'Основатель и руководитель Barbershop Original.',
+ashDescription: 'Более 10 лет опыта. Руководитель действующего барбершопа в Англии.',
     timAlt: 'Tim — старший барбер',
     bookingKicker: 'Запись онлайн',
     bookingLineOne: 'Твой новый образ',
@@ -233,6 +237,8 @@ export const translations: Record<Language, Copy> = {
     teamHeadingTwo: 'barberos',
     reviews: '186 reseñas en Booksy',
     seniorBarber: 'Barbero sénior',
+    timDescription: 'Fundador y director de Barbershop Original.',
+ashDescription: 'Más de 10 años de experiencia. Director de una barbería en Inglaterra.',
     timAlt: 'Tim — barbero sénior',
     bookingKicker: 'Reserva online',
     bookingLineOne: 'Tu nuevo look',
@@ -316,6 +322,8 @@ export const translations: Record<Language, Copy> = {
     teamHeadingTwo: 'barbers',
     reviews: '186 reviews on Booksy',
     seniorBarber: 'Senior barber',
+    timDescription: 'Founder and director of Barbershop Original.',
+ashDescription: 'Over 10 years of experience. Director of an established barbershop in England.',
     timAlt: 'Tim — senior barber',
     bookingKicker: 'Book online',
     bookingLineOne: 'Your new look',
