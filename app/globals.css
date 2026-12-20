@@ -167,8 +167,10 @@ h2 em { color: #ff5a00; font-style: normal; }
 .rating div { display: flex; flex-direction: column; gap: 7px; }
 .rating div span { display: flex; gap: 2px; color: #ff5a00; }
 .rating small { color: #747474; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
-.team-grid { width: min(430px, 100%); margin: 0 auto; display: grid; grid-template-columns: 1fr; }
-.barber-photo { height: 570px; overflow: hidden; background: #181818; }
+.team-grid { width: min(1000px, 100%); margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 50px; }
+@media (max-width: 767px) {
+  .team-grid { grid-template-columns: 1fr; gap: 40px; }
+}.barber-photo { height: 570px; overflow: hidden; background: #181818; }
 .barber-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; filter: saturate(.6) contrast(1.06); transition: filter .35s ease, transform .55s ease; }
 .barber-card:hover img { filter: saturate(.9); transform: scale(1.025); }
 .barber-info { display: flex; align-items: center; justify-content: space-between; padding: 24px 2px 16px; border-bottom: 1px solid #2a2a2a; }
