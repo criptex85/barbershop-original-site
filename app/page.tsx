@@ -352,7 +352,7 @@ export default function Home() {
     <div><p>{t.seniorBarber}</p><h3>Tim</h3></div>
   </div>
   <p className="barber-description">
-    Fundador y director de Barbershop Original.
+    {t.timDescription}
   </p>
   <a className="barber-book" href="tel:+34674636323">
     <Phone size={15} /> +34 674 636 323
@@ -367,7 +367,7 @@ export default function Home() {
     <div><p>{t.seniorBarber}</p><h3>Ash</h3></div>
   </div>
   <p className="barber-description">
-    Más de 10 años de experiencia. Director de una barbería en Inglaterra.
+    {t.ashDescription}
   </p>
   <a className="barber-book" href="tel:+34711098009">
     <Phone size={15} /> +34 711 098 009
